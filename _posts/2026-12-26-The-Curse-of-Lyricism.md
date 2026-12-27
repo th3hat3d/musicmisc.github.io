@@ -18,7 +18,7 @@ But there's the opposite too. What if vocals are completely irrelevant? You only
 
 #### The Innovation (and Fun) Limit
 
-Lyrics can only lend themselves to so much innovation, especially when it comes to the hip-hop scene. It started off with artists finding out how to communicate message best in this art form, experimenting with flow and cadence after Eric B & Rakim, and combining lyricism and flow in the 90s. How much amazement is changing up the lyricism really going to bring without a shift in production. Yes, there's a marked difference between the lyrics in Rakim's music versus Kendrick's music, but it doesn't blow me away nearly as much as an explosive production on a prettifun or OsamaSon song.
+Lyrics can only lend themselves to so much innovation, especially when it comes to the hip-hop scene. It started off with artists finding out how to communicate message best in this art form, experimenting with flow and cadence after Eric B & Rakim, and combining lyricism and flow in the 90s. How much amazement is changing up the lyricism really going to bring without a shift in production? Yes, there's a marked difference between the lyrics in Rakim's music versus Kendrick's music, but it doesn't blow me away nearly as much as an explosive production on a prettifun or OsamaSon song.
 
 I also think lyricism lends itself to regression when we consider who should be on our all-time list. There's a preset list of "safe picks" for rappers that can be our favorites. If you don't have Biggie or Jay-Z on your all-time list, it's considered "crazy" or an uneducated take. But that makes any discussion of our faves stale and boring... we might as well just have the same top 10.
 
